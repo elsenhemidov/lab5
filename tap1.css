@@ -1,0 +1,29 @@
+
+body {
+    background-color: gray;
+}
+.boxgreen, .boxblue, .boxyellow, .boxred {
+    width: 150px;
+    height: 150px;
+    position: absolute; 
+}
+.boxgreen {
+    background-color: green;
+    top: 50px;
+    left: 50px;
+}
+.boxblue {
+    background-color: blue;
+    top: 50px;
+    left: 250px; 
+}
+.boxyellow {
+    background-color: yellow;
+    top: 130px;
+    left: 110px; 
+}
+.boxred {
+    background-color: red;
+    top: 130px;
+    left: 300px;
+}
